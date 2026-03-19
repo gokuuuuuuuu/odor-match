@@ -2559,12 +2559,11 @@ function LoadingOverlay({ smiles, onCancel, onRetry }) {
             viewBox="0 0 24 24"
             fill="none"
             stroke="rgba(255,255,255,0.95)"
-            strokeWidth="1.6"
+            strokeWidth="2.2"
             strokeLinecap="round"
           >
             <circle cx="12" cy="12" r="3" />
             <path d="M12 2v4m0 12v4M2 12h4m12 0h4" />
-            <path d="m4.93 4.93 2.83 2.83m8.48 8.48 2.83 2.83M19.07 4.93l-2.83 2.83M7.76 16.24l-2.83 2.83" />
           </svg>
         </div>
       </div>
@@ -3891,11 +3890,11 @@ function ResultsPage({ query, onBack }) {
                 viewBox="0 0 24 24"
                 fill="none"
                 stroke="#fff"
-                strokeWidth="1.9"
+                strokeWidth="2.2"
                 strokeLinecap="round"
               >
                 <circle cx="12" cy="12" r="3" />
-                <path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83" />
+                <path d="M12 2v4m0 12v4M2 12h4m12 0h4" />
               </svg>
             </div>
             <span
